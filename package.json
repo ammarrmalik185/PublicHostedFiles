@@ -1,0 +1,19 @@
+{
+  "name": "publichostedfiles",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ammarrmalik185/PublicHostedFiles.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ammarrmalik185/PublicHostedFiles/issues"
+  },
+  "homepage": "https://github.com/ammarrmalik185/PublicHostedFiles#readme"
+}
